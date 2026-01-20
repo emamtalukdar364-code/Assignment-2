@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+.inter-font {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.display-flex{
+    display: flex;
+}
+
+.navber {
+    justify-content: space-between;
+    background-color: #1A0B2E;
+    text-align: center;
+    max-width: 1600px;
+    height: 92px;
+    align-items: center;
+    
+.nav-logo {
+    width: 219px;
+    height: 32px;
+   margin: 30px 200px;
+
+}
+
+.nav-links {
+    list-style: none;
+    text-decoration: none;
+    font-weight: ;
+   font-size: 1rem;
+    width: 218px;
+    height: 19px;
+    margin-top: 36px;
+    margin: auto;
+    color: #FFFFFF;
+}
+.nav-item {
+    margin-right: 32px;
+   
+  
+}
+.nav-btn {
+    background-color: none;
+    border: none;
+    border-radius: 30px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    margin-right: 200px;
+
+}
+/* navber ends here? */
+
+#banner {
+   position: relative;
+    max-width: 100%;
+    height: auto;
+}
+
+
+    
+
+.bac-img{
+    max-width: 100%;
+    height: 760px;
+}
+
+.front {
+    position: absolute;
+    width: 550px;
+    height: 558px;
+    left: 50%;
+    right: 50%;
+}
+.circle-img {
+     position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.mic-img {
+  position: absolute;
+  width: 120px;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
